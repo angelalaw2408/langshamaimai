@@ -1,0 +1,6 @@
+{
+  "name": "WhatsApp Order Funnel",
+  "description": "虚拟商品微信自动发货与订单清单生成系统，配置商家微信账号并自动向客户微信发送已选商品明细与卡密。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
