@@ -35,6 +35,15 @@ jobs:
 
       - name: Build website
         run: npm run build
+    
+      - name: Verify build output
+        run: |
+          echo "Checking dist folder..."
+          find dist -maxdepth 3 -type f -print
+          echo "Checking CSS files..."
+          find dist -type f -name "*.css" -print
+          echo "Checking JS files..."
+          find dist -type f -name "*.js" -print
 
       - name: Upload website
         uses: actions/upload-pages-artifact@v3
